@@ -1,0 +1,17 @@
+<mediawiki>
+  <page>
+    <title>Jane Doe</title>
+    <revision>
+      <text xml:space="preserve">* "Clean water improves health for everyone."
+* ''Hygiene is health in daily practice.''
+* Short
+      </text>
+    </revision>
+  </page>
+  <page>
+    <title>Category:Water</title>
+    <revision>
+      <text xml:space="preserve">* Should not be ingested</text>
+    </revision>
+  </page>
+</mediawiki>

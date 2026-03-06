@@ -1,0 +1,20 @@
+{
+  "brand": "Bidet Marketing",
+  "keywords": [
+    "clean",
+    "cleanliness",
+    "hygiene",
+    "water",
+    "fresh",
+    "health",
+    "wellness",
+    "sustainable",
+    "comfort"
+  ],
+  "theme_terms": {
+    "hygiene": ["clean", "hygiene", "fresh", "wash"],
+    "water": ["water", "flow", "river", "conservation"],
+    "wellness": ["health", "comfort", "care", "daily"],
+    "sustainability": ["sustainable", "waste", "reuse", "environment"]
+  }
+}
